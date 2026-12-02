@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Os Zé Colmeias – Terceirão</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#141c35;--navy2:#1d2748;--gold:#c9a24b;--cream:#f6f1e6;--ink:#1b2340;--mu:#6b6a62;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--navy)}
+*{box-sizing:inherit}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif}
+.w{max-width:1140px;margin:auto;padding:0 20px}.serif{font-family:'Playfair Display',Georgia,serif}
+.top{background:var(--navy);border-bottom:1px solid #ffffff1a}.top .w{display:flex;justify-content:space-between;align-items:center;height:70px}
+.br{display:flex;align-items:center;gap:10px;color:#fff}.br i{width:34px;height:34px;border:1px solid #ffffff40;border-radius:8px;display:grid;place-items:center;color:var(--gold);font-style:normal}.br b{display:block;font:600 19px 'Playfair Display',serif}.br small{display:block;color:var(--gold);font-size:9px;letter-spacing:.14em;font-weight:700}
+button,.bt{font:600 14px 'DM Sans',sans-serif;cursor:pointer;border-radius:6px;padding:11px 18px;border:1px solid transparent;text-decoration:none;display:inline-block}
+.gh{background:transparent;color:#fff;border-color:#ffffff40}.nv{background:var(--navy);color:#fff}
+.hero{background:radial-gradient(ellipse at 80% 0,#2a3556 0,var(--navy) 60%);color:#fff;padding:70px 0 80px;border-bottom:3px solid var(--gold)}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
+.ey{color:var(--gold);font-size:11px;letter-spacing:.2em;font-weight:700;display:flex;align-items:center;gap:10px}.ey:before{content:"";width:24px;height:1px;background:var(--gold)}
+h1{font:500 clamp(40px,6.4vw,76px)/1 'Playfair Display',serif;margin:20px 0;letter-spacing:-.02em}h1 em{color:var(--gold)}
+.hero p{color:#e4e6ee;font-size:17px;line-height:1.6;max-width:430px}.hero a{color:#fff;font-weight:700;border-bottom:1px solid var(--gold);text-decoration:none;padding-bottom:2px}
+.fr{position:relative;border:1px solid #c9a24b80;padding:8px;background:#ffffff05}.fr:before,.fr:after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--gold)}.fr:before{top:-3px;left:-3px;border-right:0;border-bottom:0}.fr:after{bottom:-3px;right:-3px;border-left:0;border-top:0}
+.fr>div{background:var(--navy2);padding:34px 20px 18px;text-align:center}.fr img{width:100%;display:block}.fr small{display:block;margin-top:14px;color:var(--gold);font-size:10px;letter-spacing:.2em}
+.tabs{display:flex;gap:30px;border-bottom:1px solid #00000020;margin-top:6px}.tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--mu);padding:20px 0;border-radius:0;font-size:15px}.tabs button.on{color:var(--ink);border-color:var(--gold)}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:44px}.hd .ey{color:#8a6a1f;font-size:10px}.hd .ey:before{display:none}
+h2{font:500 clamp(36px,5vw,56px)/1.05 'Playfair Display',serif;margin:8px 0;letter-spacing:-.02em}.sub{color:var(--mu);margin:0}
+.fl{display:flex;gap:8px;margin:22px 0}.fl button{background:none;border:1px solid #00000030;border-radius:20px;padding:8px 16px;color:var(--ink);font-size:13px}.fl button.on{background:#eadfc3;border-color:#d8c690}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.it{aspect-ratio:1;background:#ddd;border-radius:8px;overflow:hidden;cursor:pointer;position:relative}.it img,.it video{width:100%;height:100%;object-fit:cover;display:block}.it span{position:absolute;right:8px;bottom:6px;color:#fff;text-shadow:0 1px 4px #000}
+.em{border:1px dashed #c9a24b99;border-radius:12px;padding:60px 20px;text-align:center;margin-top:6px}.em h3{font:500 28px 'Playfair Display',serif;margin:10px 0 4px}.em p{color:var(--mu);margin:0 0 14px}
+.card{background:#fff;border:1px solid #0000001a;border-radius:10px;padding:16px 18px;margin:12px 0}.card b{font-family:'Playfair Display',serif;font-size:18px}.card small{color:var(--mu)}.card p{white-space:pre-wrap;margin:8px 0 0;line-height:1.55}
+input,textarea{width:100%;border:1px solid #0003;border-radius:6px;padding:11px;font:inherit;margin:5px 0;background:#fffdf8;color:var(--ink)}
+footer{background:#ece4d2;margin-top:70px;padding:26px 0;color:var(--mu);font-size:13px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}footer b{font:500 16px 'Playfair Display',serif;color:var(--ink)}
+.hid{display:none!important}
+#lb,#pw,#fm,#cm{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:9}#lb{background:#000d}#pw,#fm,#cm{background:#0009}#lb.on,#pw.on,#fm.on,#cm.on{display:flex}#cap{position:absolute;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom,0px));text-align:center;color:#fff;padding:0 90px;text-shadow:0 1px 4px #000;pointer-events:none}.mod{max-height:92vh;overflow:auto}#lb img,#lb video{max-width:94vw;max-height:86vh}
+#lb button{position:absolute;background:#0008;color:#fff;border-color:#fff4}#px{left:10px}#nx{right:10px}#cl{top:calc(10px + env(safe-area-inset-top,0px));right:10px}#dl{bottom:calc(14px + env(safe-area-inset-bottom,0px));right:10px}
+.mod{background:#fff;border-radius:12px;padding:24px;width:min(360px,92vw)}.mod h3{font:500 24px 'Playfair Display',serif;margin:0 0 6px}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr;gap:36px}.hero{padding:44px 0 56px}}
+</style></head><body>
+<div class="top"><div class="w"><div class="br"><i>★</i><div><b>Os Zé Colmeias</b><small>ARQUIVO DA TURMA</small></div></div><button class="gh" id="ar">🔒 Área da turma</button></div></div>
+<section class="hero"><div class="w"><div><div class="ey">MEMÓRIAS DE FORMATURA</div><h1>O que a gente <em>leva daqui.</em></h1><p>As fotos, os vídeos e os recados do nosso Terceirão. Um lugar pra voltar sempre que bater saudade.</p><a href="#main" id="go">Abrir o álbum →</a></div>
+<div class="fr"><div><img alt="Terceirão – Os zé colmeias" src="logo.webp"><small>— INFORMÁTICA · MATUTINO —</small></div></div></div></section>
+<main class="w" id="main"><div class="tabs"><button id="t1" class="on">🖼 Álbum</button><button id="t2">💬 Mural de mensagens</button><button id="t3">🕰 Futuro</button></div>
+<section id="s1"><div class="hd"><div><div class="ey">01 · FOTOS E VÍDEOS</div><h2>Álbum da turma</h2><p class="sub">Abra uma lembrança para ver de perto.</p></div><div id="act"></div></div>
+<div class="fl"><button class="on" data-f="all">Tudo</button><button data-f="img">Fotos</button><button data-f="video">Vídeos</button></div>
+<div class="grid" id="grid"></div><div class="em" id="em"><h3>A primeira lembrança é por sua conta.</h3><p>O álbum ainda está vazio. Uma foto já é um começo.</p></div></section>
+<section id="s2" class="hid"><div class="hd"><div><div class="ey">02 · RECADOS</div><h2>Mural de mensagens</h2><p class="sub">Deixe uma carta pra turma, pros professores, pra quem quiser.</p></div></div>
+<div class="card" style="margin-top:22px"><input id="nm" placeholder="Seu nome" maxlength="60"><textarea id="tx" rows="4" placeholder="Escreva sua mensagem…" maxlength="2000"></textarea><button class="nv" id="sd">Publicar mensagem</button> <small id="st"></small></div><div id="ml"></div></section>
+<section id="s3" class="hid"><div class="hd"><div><div class="ey">03 · DAQUI PRA FRENTE</div><h2>Futuro</h2><p class="sub">Atualizações da turma ao longo dos anos: reencontros, novidades, conquistas.</p></div><div id="fa"></div></div><div id="fut"></div></section></main>
+<footer><div class="w"><b>Terceirão · Os Zé Colmeias</b><span>Feito pra guardar o que a gente viveu. · <a href="#" id="adm" style="color:inherit">admin</a></span></div></footer>
+<div id="lb"><button id="cl">✕</button><button id="px">‹</button><div id="lc"></div><div id="cap"></div><button id="nx">›</button><button id="dl" class="hid">🗑 Apagar</button></div>
+<div id="pw"><div class="mod"><h3>Área da turma</h3><p class="sub" style="margin-bottom:10px">Digite a senha da turma pra publicar.</p><input id="pi" type="password" placeholder="Senha"><small id="pe" style="color:#a33"></small><div style="margin-top:10px;display:flex;gap:8px"><button class="nv" id="po">Entrar</button><button id="pc">Cancelar</button></div></div></div>
+<div id="cm"><div class="mod"><h3>Legendas</h3><p class="sub" style="margin-bottom:8px">Opcional. Escreva uma legenda pra cada foto ou uma só pra todas.</p><div id="cl2" style="max-height:48vh;overflow:auto"></div><div style="margin-top:10px;display:flex;gap:8px"><button class="nv" id="cp">Publicar</button><button id="cx">Cancelar</button></div></div></div>
+<div id="fm"><div class="mod"><h3>Nova atualização</h3><input id="fn" placeholder="Seu nome" maxlength="60"><input id="fy" type="number" placeholder="Ano"><textarea id="ft" rows="4" placeholder="O que aconteceu?" maxlength="2000"></textarea><input id="ff" type="file" accept="image/*"><div style="margin-top:10px;display:flex;gap:8px"><button class="nv" id="fp">Publicar</button><button id="fx">Cancelar</button></div><small id="fe" style="color:#a33"></small></div></div>
+<script>
+const $=i=>document.getElementById(i);let ph=[],vis=[],idx=0,flt='all',drive='',pass='',adm='',pend=[];
+const sv=(k,v)=>{try{sessionStorage.setItem(k,v)}catch(e){}};
+try{pass=sessionStorage.getItem('zs')||'';adm=sessionStorage.getItem('za')||''}catch(e){}
+function el(t,p={},x=''){const e=document.createElement(t);Object.assign(e,p);if(x)e.textContent=x;return e}
+async function api(path,o={}){o.headers={'x-senha':pass,'x-admin':adm,...(o.headers||{})};const r=await fetch('/api/'+path,o);let j={};try{j=await r.json()}catch(e){j={erro:r.status==413?'Arquivo grande demais (limite de uns 5 MB).':'Erro '+r.status}}if(!r.ok)throw new Error(j.erro||'Erro');return j}
+const JH={'content-type':'application/json'};
+function tab(n){[1,2,3].forEach(i=>{$('s'+i).classList.toggle('hid',n!=i);$('t'+i).classList.toggle('on',n==i)})}
+$('t1').onclick=()=>tab(1);$('t2').onclick=()=>tab(2);$('t3').onclick=()=>tab(3);$('go').onclick=()=>tab(1);
+document.querySelectorAll('.fl button').forEach(b=>b.onclick=()=>{flt=b.dataset.f;document.querySelectorAll('.fl button').forEach(x=>x.classList.toggle('on',x==b));draw()});
+function ask(){$('pe').textContent='';$('pi').value='';$('pw').classList.add('on');$('pi').focus()}
+$('pc').onclick=()=>$('pw').classList.remove('on');
+$('po').onclick=async()=>{pass=$('pi').value.trim();try{await api('login',{method:'POST'});sv('zs',pass);$('pw').classList.remove('on');bar()}catch(e){pass='';$('pe').textContent=e.message}};
+$('pi').onkeydown=e=>{if(e.key=='Enter')$('po').click()};$('ar').onclick=()=>pass?bar():ask();
+$('adm').onclick=async e=>{e.preventDefault();const v=prompt('Senha de administrador:');if(!v)return;adm=v.trim();try{await api('admin',{method:'POST'});sv('za',adm);load()}catch(x){adm='';alert('Senha de administrador incorreta ou ainda não configurada.')}};
+function bar(){$('ar').textContent=pass?'🔓 Área liberada':'🔒 Área da turma';const a=$('act');a.textContent='';
+if(drive)a.append(el('a',{className:'bt gh',style:'color:var(--ink);border-color:#0003;margin-right:8px',href:drive,target:'_blank',rel:'noopener'},'Pasta no Drive'));
+if(adm){const l=el('button',{className:'gh',style:'color:var(--ink);border-color:#0003;margin-right:8px'},'Definir link do Drive');l.onclick=async()=>{const u=prompt('Cole o link da pasta do Drive:',drive);if(u===null)return;try{await api('drive',{method:'POST',headers:JH,body:JSON.stringify({url:u.trim()})});load()}catch(e){alert(e.message)}};a.append(l)}
+const f=el('input',{type:'file',multiple:true,accept:'image/*,video/*',style:'display:none'}),b=el('button',{className:'nv',id:'addb'},'＋ Adicionar ao álbum');
+b.onclick=()=>pass?f.click():ask();f.onchange=()=>{askCaps([...f.files]);f.value=''};a.append(b,f)}
+const U=p=>'/api/img/'+p.img;
+function draw(){vis=ph.filter(p=>flt=='all'||p.type==flt);const g=$('grid');g.textContent='';$('em').classList.toggle('hid',vis.length>0);
+vis.forEach((p,i)=>{const d=el('div',{className:'it'});d.append(p.type=='video'?el('video',{src:U(p),preload:'metadata',muted:true}):el('img',{src:U(p),loading:'lazy',alt:p.cap||''}));if(p.type=='video')d.append(el('span',{},'▶'));d.onclick=()=>open(i);g.append(d)})}
+function open(i){idx=(i+vis.length)%vis.length;const p=vis[idx],c=$('lc');c.textContent='';c.append(p.type=='video'?el('video',{src:U(p),controls:true,autoplay:true}):el('img',{src:U(p)}));$('cap').textContent=p.cap||'';$('dl').classList.toggle('hid',!adm);$('lb').classList.add('on')}
+const cl=()=>{$('lb').classList.remove('on');$('lc').textContent=''};$('cl').onclick=cl;$('px').onclick=()=>open(idx-1);$('nx').onclick=()=>open(idx+1);
+$('dl').onclick=async()=>{const p=vis[idx];if(p&&confirm('Apagar esta lembrança?')){try{await api('del?k=p/'+p.id,{method:'DELETE'});cl();load()}catch(e){alert(e.message)}}};
+document.onkeydown=e=>{if(!$('lb').classList.contains('on'))return;if(e.key=='ArrowLeft')open(idx-1);if(e.key=='ArrowRight')open(idx+1);if(e.key=='Escape')cl()};
+let sx=0;$('lb').ontouchstart=e=>sx=e.touches[0].clientX;$('lb').ontouchend=e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>60)open(idx+(d<0?1:-1))};
+async function shrink(f){if(!f.type.startsWith('image/')||f.type=='image/gif')return f;try{const b=await createImageBitmap(f),k=Math.min(1,1800/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(x=>r(x||f),'image/jpeg',.82))}catch(e){return f}}
+function askCaps(fs){if(!fs.length)return;pend=fs;const L=$('cl2');L.textContent='';L.append(el('input',{id:'ca',placeholder:'Legenda para todas (opcional)'}));fs.forEach(f=>{const r=el('div',{style:'display:flex;gap:8px;align-items:center;margin:6px 0'});r.append(f.type.startsWith('image')?el('img',{src:URL.createObjectURL(f),style:'width:44px;height:44px;object-fit:cover;border-radius:6px'}):el('span',{},'🎬'),el('input',{placeholder:f.name.slice(0,28),className:'cp1'}));L.append(r)});$('cm').classList.add('on')}
+$('cx').onclick=()=>$('cm').classList.remove('on');
+$('cp').onclick=async()=>{const fs=pend,all=$('ca').value.trim(),ins=[...document.querySelectorAll('.cp1')],errs=[];$('cm').classList.remove('on');
+for(let i=0;i<fs.length;i++){$('addb').textContent=`Enviando ${i+1}/${fs.length}…`;try{const fd=new FormData();fd.append('file',await shrink(fs[i]),fs[i].name);fd.append('cap',ins[i].value.trim()||all);await api('photo',{method:'POST',body:fd})}catch(e){errs.push(fs[i].name+': '+e.message)}}
+await load();if(errs.length)alert(errs.slice(0,5).join('\n'))};
+$('fx').onclick=()=>$('fm').classList.remove('on');
+$('fp').onclick=async()=>{const m=$('ft').value.trim();if(!m){$('fe').textContent='Escreva a atualização.';return}$('fe').textContent='Publicando…';try{const fd=new FormData();fd.append('n',$('fn').value.trim());fd.append('y',$('fy').value||new Date().getFullYear());fd.append('m',m);const f=$('ff').files[0];if(f)fd.append('file',await shrink(f),f.name);await api('future',{method:'POST',body:fd});$('ft').value='';$('ff').value='';$('fm').classList.remove('on');load()}catch(e){$('fe').textContent=e.message}};
+$('sd').onclick=async()=>{if(!pass)return ask();const n=$('nm').value.trim(),m=$('tx').value.trim();if(!m){$('st').textContent='Escreva algo 🙂';return}try{await api('msg',{method:'POST',headers:JH,body:JSON.stringify({n,m})});$('tx').value='';$('st').textContent='Publicada! 💛';load()}catch(e){$('st').textContent=e.message}};
+const fb=el('button',{className:'nv'},'＋ Nova atualização');fb.onclick=()=>{if(!pass)return ask();$('fy').value=new Date().getFullYear();$('fe').textContent='';$('fm').classList.add('on')};$('fa').append(fb);
+const dt=t=>new Date(t).toLocaleDateString('pt-BR');
+function del(k,msg){const r=el('button',{style:'margin-top:8px;font-size:12px;padding:4px 10px;background:none;border-color:#0003'},'apagar');r.onclick=async()=>{if(confirm(msg)){try{await api('del?k='+k,{method:'DELETE'});load()}catch(e){alert(e.message)}}};return r}
+async function load(){try{const d=await(await fetch('/api/list')).json();ph=(d.photos||[]).sort((a,b)=>a.t-b.t);drive=d.drive||'';
+const m=$('ml');m.textContent='';(d.msgs||[]).sort((a,b)=>b.t-a.t).forEach(x=>{const c=el('div',{className:'card'});c.append(el('b',{},x.n||'Anônimo'),el('small',{},'  ·  '+dt(x.t)),el('p',{},x.m));if(adm)c.append(del('m/'+x.id,'Apagar mensagem?'));m.append(c)});
+const L=$('fut');L.textContent='';const rows=(d.future||[]).sort((a,b)=>(b.y-a.y)||(b.t-a.t));let cy=null;
+rows.forEach(x=>{if(x.y!==cy){cy=x.y;L.append(el('h3',{className:'serif',style:'font-size:34px;margin:34px 0 4px;color:#8a6a1f'},String(cy)))}const c=el('div',{className:'card'});c.append(el('b',{},x.n||'Anônimo'),el('small',{},'  ·  '+dt(x.t)),el('p',{},x.m));if(x.img)c.append(el('img',{src:'/api/img/'+x.img,style:'max-width:100%;border-radius:8px;margin-top:10px'}));if(adm)c.append(del('f/'+x.id,'Apagar atualização?'));L.append(c)});
+if(!rows.length)L.append(el('div',{className:'em'},'Nenhuma atualização ainda. Volte daqui a alguns anos 🙂'));
+draw();bar()}catch(e){$('em').querySelector('h3').textContent='Não foi possível carregar.';bar()}}
+bar();load();
+</script></body></html>
